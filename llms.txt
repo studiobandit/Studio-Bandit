@@ -22,3 +22,7 @@
 - Email: hello@studiobandit.co.uk
 - Instagram: https://www.instagram.com/studio.bandit/
 - Website: https://www.studiobandit.co.uk/ (new site launching early 2027)
+
+## Pages
+- [Home](https://www.studiobandit.co.uk/): Who we are, what we do and how to book a free discovery call
+- [Privacy policy](https://www.studiobandit.co.uk/privacy-policy.html): How we handle enquiry data under UK GDPR
