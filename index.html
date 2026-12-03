@@ -74,6 +74,17 @@
   content: "·";
   margin-right: 1em;
 }
+  /* Get in touch */
+  .sb-contact{margin-top:clamp(28px,5vh,56px);padding:clamp(24px,4vw,40px);width:min(100%,640px);
+    border:1px solid rgba(235,245,255,.35);border-radius:24px;display:flex;flex-direction:column;align-items:center;}
+  .sb-contact-h{font-weight:500;color:var(--sb-lime);font-size:clamp(24px,3vw,38px);line-height:1;
+    letter-spacing:-.03em;margin:0 0 .5em;}
+  .sb-contact .sb-copy{margin:0;}
+  .sb-contact .sb-links{margin-top:clamp(16px,2.5vh,24px);}
+  .sb-btn--primary{font-size:15px;font-weight:500;padding:14px 26px;}
+  .sb-btn--ghost{background:transparent;color:var(--sb-ice);box-shadow:inset 0 0 0 1px rgba(235,245,255,.6);}
+  .sb-btn--ghost:hover{background:var(--sb-pink);color:var(--sb-black);box-shadow:none;}
+  .sb-alt{font-family:var(--sb-mono);font-size:12px;letter-spacing:.04em;opacity:.8;margin:clamp(18px,3vh,28px) 0 10px;}
 </style>
   <script type="application/ld+json">
 {
@@ -125,11 +136,20 @@
     <p class="sb-copy">We are an independent, UK-registered design studio based in London and Leamington Spa and work with smaller businesses, covering branding, motion, social media and web design.</p>
 
 <p class="sb-copy">We're a two-person studio, founded by Caleb Pannu and Esha Mistry. This means that we take on a maximum of two clients at a time, so every project gets our full attention and a collaborative approach.</p>
-<p class="sb-copy">Our new website lands in early 2027. If you'd like to see some of our work, please say hello at hello@studiobandit.co.uk or visit our Instagram @studio.bandit.</p>
-    <div class="sb-links">
-      <a class="sb-btn" href="https://www.instagram.com/studio.bandit/" target="_blank" rel="noopener">@studio.bandit ↗</a>
-      <a class="sb-btn" href="mailto:hello@studiobandit.co.uk">hello@studiobandit.co.uk ↗</a>
-    </div>
+<p class="sb-copy">Our new website lands in early 2027. In the meantime, you can see some of our work on Instagram @studio.bandit.</p>
+
+    <section class="sb-contact" id="contact" aria-labelledby="sb-contact-h">
+      <h2 class="sb-contact-h" id="sb-contact-h">Get in touch for a free discovery call and quote</h2>
+      <p class="sb-copy">Tell us a bit about your business in our short form. It takes around 5 minutes, and we'll get back to you to book your call.</p>
+      <div class="sb-links">
+        <a class="sb-btn sb-btn--primary" href="https://forms.gle/VgEo32Jr2FGy64jE9" target="_blank" rel="noopener">Book a discovery call ↗</a>
+      </div>
+      <p class="sb-alt">Rather just chat?</p>
+      <div class="sb-links" style="margin-top:0">
+        <a class="sb-btn sb-btn--ghost" href="mailto:hello@studiobandit.co.uk">hello@studiobandit.co.uk ↗</a>
+        <a class="sb-btn sb-btn--ghost" href="https://www.instagram.com/studio.bandit/" target="_blank" rel="noopener">@studio.bandit ↗</a>
+      </div>
+    </section>
   </main>
 
   <footer class="sb-foot">
